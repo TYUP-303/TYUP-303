@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "RazerBlade17",
-  "updatedAt": "2026-11-29T12:00:22.546Z",
+  "updatedAt": "2026-11-30T12:00:22.575Z",
   "totals": {
-    "totalTokens": 2776503101,
-    "inputTokens": 28840292,
-    "outputTokens": 12989423,
-    "cacheCreationTokens": 77473016,
-    "cacheReadTokens": 2657037758,
-    "totalCost": 1570.8280442250002
+    "totalTokens": 3215303429,
+    "inputTokens": 29345918,
+    "outputTokens": 14072544,
+    "cacheCreationTokens": 83407695,
+    "cacheReadTokens": 3086917910,
+    "totalCost": 1750.111984975
   },
   "daily": [
     {
@@ -1729,6 +1729,47 @@
           "outputTokens": 1848,
           "cacheCreationTokens": 48283,
           "cacheReadTokens": 40779,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-11-30",
+      "totalTokens": 438800328,
+      "inputTokens": 505626,
+      "outputTokens": 1083121,
+      "cacheCreationTokens": 5934679,
+      "cacheReadTokens": 429880152,
+      "totalCost": 179.28394074999989,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 142.9475147999997,
+          "totalTokens": 0,
+          "inputTokens": 3026,
+          "outputTokens": 840268,
+          "cacheCreationTokens": 5306645,
+          "cacheReadTokens": 423840224,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 25.31421495,
+          "totalTokens": 0,
+          "inputTokens": 502518,
+          "outputTokens": 186491,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 386973,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 11.022211000000002,
+          "totalTokens": 0,
+          "inputTokens": 82,
+          "outputTokens": 56362,
+          "cacheCreationTokens": 628034,
+          "cacheReadTokens": 5652955,
           "totalCost": 0
         }
       ]
