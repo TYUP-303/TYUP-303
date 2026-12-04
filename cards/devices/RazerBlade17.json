@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "RazerBlade17",
-  "updatedAt": "2026-12-03T12:00:44.807Z",
+  "updatedAt": "2026-12-04T12:00:29.582Z",
   "totals": {
-    "totalTokens": 6093381245,
-    "inputTokens": 29426533,
-    "outputTokens": 22771326,
-    "cacheCreationTokens": 148864736,
-    "cacheReadTokens": 5890638407,
-    "totalCost": 3056.4002969999983
+    "totalTokens": 7147904440,
+    "inputTokens": 29607759,
+    "outputTokens": 26156250,
+    "cacheCreationTokens": 180057572,
+    "cacheReadTokens": 6909824885,
+    "totalCost": 3650.732124549998
   },
   "daily": [
     {
@@ -1888,31 +1888,31 @@
     },
     {
       "period": "2026-12-03",
-      "totalTokens": 1482634106,
-      "inputTokens": 8226,
-      "outputTokens": 4851477,
-      "cacheCreationTokens": 38924071,
-      "cacheReadTokens": 1438850332,
-      "totalCost": 716.1634329499983,
+      "totalTokens": 1703980074,
+      "inputTokens": 9352,
+      "outputTokens": 5458252,
+      "cacheCreationTokens": 45608991,
+      "cacheReadTokens": 1652903479,
+      "totalCost": 831.784140349998,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
-          "cost": 597.3866509999989,
+          "cost": 681.8449303999976,
           "totalTokens": 0,
-          "inputTokens": 7306,
-          "outputTokens": 3955000,
-          "cacheCreationTokens": 32860676,
-          "cacheReadTokens": 1340040650,
+          "inputTokens": 8236,
+          "outputTokens": 4427981,
+          "cacheCreationTokens": 37288571,
+          "cacheReadTokens": 1537899547,
           "totalCost": 0
         },
         {
           "modelName": "claude-fable-5-2",
-          "cost": 118.54767879999989,
+          "cost": 149.71010679999998,
           "totalTokens": 0,
-          "inputTokens": 910,
-          "outputTokens": 886740,
-          "cacheCreationTokens": 5767349,
-          "cacheReadTokens": 98415144,
+          "inputTokens": 1106,
+          "outputTokens": 1020534,
+          "cacheCreationTokens": 8024374,
+          "cacheReadTokens": 114609394,
           "totalCost": 0
         },
         {
@@ -1923,6 +1923,47 @@
           "outputTokens": 9737,
           "cacheCreationTokens": 296046,
           "cacheReadTokens": 394538,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-04",
+      "totalTokens": 833177227,
+      "inputTokens": 180100,
+      "outputTokens": 2778149,
+      "cacheCreationTokens": 24507916,
+      "cacheReadTokens": 805133331,
+      "totalCost": 478.7111201500003,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 277.3596775999998,
+          "totalTokens": 0,
+          "inputTokens": 3134,
+          "outputTokens": 1511536,
+          "cacheCreationTokens": 16346702,
+          "cacheReadTokens": 589219863,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 191.16157340000012,
+          "totalTokens": 0,
+          "inputTokens": 1640,
+          "outputTokens": 1200698,
+          "cacheCreationTokens": 8161214,
+          "cacheReadTokens": 215852127,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 10.18986915,
+          "totalTokens": 0,
+          "inputTokens": 175326,
+          "outputTokens": 65915,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 61341,
           "totalCost": 0
         }
       ]
