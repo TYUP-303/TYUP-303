@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "MacBookAir15",
-  "updatedAt": "2026-12-26T01:00:32.877Z",
+  "updatedAt": "2026-12-27T01:00:31.191Z",
   "totals": {
-    "totalTokens": 44449928789,
-    "inputTokens": 140804397,
-    "outputTokens": 159934369,
-    "cacheCreationTokens": 1228430178,
-    "cacheReadTokens": 42910665918,
-    "totalCost": 29005.527489600005
+    "totalTokens": 45829759028,
+    "inputTokens": 145733376,
+    "outputTokens": 164975292,
+    "cacheCreationTokens": 1255395537,
+    "cacheReadTokens": 44253538568,
+    "totalCost": 29808.650686450004
   },
   "daily": [
     {
@@ -6654,41 +6654,92 @@
     },
     {
       "period": "2026-12-26",
-      "totalTokens": 332468821,
-      "inputTokens": 332613,
-      "outputTokens": 960553,
-      "cacheCreationTokens": 7769649,
-      "cacheReadTokens": 323406006,
-      "totalCost": 183.18235380000004,
+      "totalTokens": 1062446290,
+      "inputTokens": 2674791,
+      "outputTokens": 3890150,
+      "cacheCreationTokens": 26037126,
+      "cacheReadTokens": 1029821895,
+      "totalCost": 647.6617458499994,
       "modelBreakdowns": [
         {
           "modelName": "claude-fable-5-2",
-          "cost": 90.55242899999999,
+          "cost": 366.54181279999995,
           "totalTokens": 0,
-          "inputTokens": 1140,
-          "outputTokens": 616999,
-          "cacheCreationTokens": 2039157,
-          "cacheReadTokens": 166184185,
+          "inputTokens": 4054,
+          "outputTokens": 2619705,
+          "cacheCreationTokens": 8402712,
+          "cacheReadTokens": 636388944,
           "totalCost": 0
         },
         {
           "modelName": "claude-opus-5-6",
-          "cost": 77.02238960000003,
+          "cost": 199.74761759999998,
           "totalTokens": 0,
-          "inputTokens": 754,
-          "outputTokens": 270555,
-          "cacheCreationTokens": 5730492,
-          "cacheReadTokens": 132117263,
+          "inputTokens": 2004,
+          "outputTokens": 839348,
+          "cacheCreationTokens": 17634414,
+          "cacheReadTokens": 268721983,
           "totalCost": 0
         },
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 15.6075352,
+          "cost": 79.5264072,
           "totalTokens": 0,
-          "inputTokens": 330719,
-          "outputTokens": 72999,
+          "inputTokens": 1856448,
+          "outputTokens": 373610,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 25104558,
+          "cacheReadTokens": 124326058,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-hydrogen",
+          "cost": 1.8459082500000008,
+          "totalTokens": 0,
+          "inputTokens": 812285,
+          "outputTokens": 57487,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 384910,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-27",
+      "totalTokens": 649852770,
+      "inputTokens": 2586801,
+      "outputTokens": 2111326,
+      "cacheCreationTokens": 8697882,
+      "cacheReadTokens": 636456761,
+      "totalCost": 338.6438048,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 139.25809880000006,
+          "totalTokens": 0,
+          "inputTokens": 1758,
+          "outputTokens": 979616,
+          "cacheCreationTokens": 2923177,
+          "cacheReadTokens": 266442814,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.3-astra",
+          "cost": 103.09847919999999,
+          "totalTokens": 0,
+          "inputTokens": 2583349,
+          "outputTokens": 493886,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 156690618,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 96.28722680000001,
+          "totalTokens": 0,
+          "inputTokens": 1694,
+          "outputTokens": 637824,
+          "cacheCreationTokens": 5774705,
+          "cacheReadTokens": 213323329,
           "totalCost": 0
         }
       ]
@@ -6696,7 +6747,7 @@
   ],
   "toolDaily": {
     "Codex": {
-      "undefined": 78.57058524
+      "undefined": 103.278302
     },
     "Gemini": {},
     "Copilot": {}
