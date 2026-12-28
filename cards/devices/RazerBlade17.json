@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "RazerBlade17",
-  "updatedAt": "2026-12-27T12:00:24.602Z",
+  "updatedAt": "2026-12-28T12:00:25.459Z",
   "totals": {
-    "totalTokens": 9215627131,
-    "inputTokens": 29683747,
-    "outputTokens": 31604121,
-    "cacheCreationTokens": 278494242,
-    "cacheReadTokens": 8873526482,
-    "totalCost": 4927.985104649997
+    "totalTokens": 9221259784,
+    "inputTokens": 29683785,
+    "outputTokens": 31619475,
+    "cacheCreationTokens": 279962693,
+    "cacheReadTokens": 8877675292,
+    "totalCost": 4940.869706649997
   },
   "daily": [
     {
@@ -2484,6 +2484,27 @@
           "outputTokens": 95550,
           "cacheCreationTokens": 8026395,
           "cacheReadTokens": 84834040,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-28",
+      "totalTokens": 5632653,
+      "inputTokens": 38,
+      "outputTokens": 15354,
+      "cacheCreationTokens": 1468451,
+      "cacheReadTokens": 4148810,
+      "totalCost": 12.884602000000001,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 12.884602000000001,
+          "totalTokens": 0,
+          "inputTokens": 38,
+          "outputTokens": 15354,
+          "cacheCreationTokens": 1468451,
+          "cacheReadTokens": 4148810,
           "totalCost": 0
         }
       ]
