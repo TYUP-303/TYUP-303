@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "MacBookAir15",
-  "updatedAt": "2026-12-28T01:00:30.483Z",
+  "updatedAt": "2026-12-29T01:00:29.767Z",
   "totals": {
-    "totalTokens": 47077802849,
-    "inputTokens": 156045106,
-    "outputTokens": 167848463,
-    "cacheCreationTokens": 1259525289,
-    "cacheReadTokens": 45484267736,
-    "totalCost": 30487.969423930004
+    "totalTokens": 47482604359,
+    "inputTokens": 156392389,
+    "outputTokens": 169119816,
+    "cacheCreationTokens": 1273602065,
+    "cacheReadTokens": 45873360797,
+    "totalCost": 30964.441343690003
   },
   "daily": [
     {
@@ -6358,7 +6358,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 0.63682542,
+          "cost": 0.6368254200000001,
           "totalTokens": 0,
           "inputTokens": 1664358,
           "outputTokens": 15977,
@@ -6375,11 +6375,11 @@
       "outputTokens": 775363,
       "cacheCreationTokens": 1181316,
       "cacheReadTokens": 374785151,
-      "totalCost": 171.40586405999997,
+      "totalCost": 172.65567725999998,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 128.53019479999998,
+          "cost": 129.78000799999998,
           "totalTokens": 0,
           "inputTokens": 3187091,
           "outputTokens": 469586,
@@ -6419,7 +6419,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 1.82526006,
+          "cost": 1.8252600600000002,
           "totalTokens": 0,
           "inputTokens": 2961497,
           "outputTokens": 74086,
@@ -6446,11 +6446,11 @@
       "outputTokens": 2121131,
       "cacheCreationTokens": 6298215,
       "cacheReadTokens": 673796809,
-      "totalCost": 431.557076445,
+      "totalCost": 630.8771512449999,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 332.2665956,
+          "cost": 534.7048896,
           "totalTokens": 0,
           "inputTokens": 8721435,
           "outputTokens": 1526215,
@@ -6490,7 +6490,7 @@
         },
         {
           "modelName": "gpt-6.2-sol",
-          "cost": 0.8701422,
+          "cost": 1.4691744,
           "totalTokens": 0,
           "inputTokens": 298559,
           "outputTokens": 6454,
@@ -6500,7 +6500,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 2.22056452,
+          "cost": 2.2205645200000017,
           "totalTokens": 0,
           "inputTokens": 3196188,
           "outputTokens": 68526,
@@ -6537,11 +6537,11 @@
       "outputTokens": 4839188,
       "cacheCreationTokens": 30933139,
       "cacheReadTokens": 968662590,
-      "totalCost": 671.4998168149999,
+      "totalCost": 706.8219584149999,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 79.1342692,
+          "cost": 114.45641080000001,
           "totalTokens": 0,
           "inputTokens": 1964084,
           "outputTokens": 353420,
@@ -6756,12 +6756,12 @@
     },
     {
       "period": "2026-12-28",
-      "totalTokens": 425720,
-      "inputTokens": 976,
-      "outputTokens": 710,
-      "cacheCreationTokens": 0,
-      "cacheReadTokens": 424034,
-      "totalCost": 0.20582160000000002,
+      "totalTokens": 258350111,
+      "inputTokens": 347299,
+      "outputTokens": 849529,
+      "cacheCreationTokens": 10007720,
+      "cacheReadTokens": 247132526,
+      "totalCost": 175.63916995999998,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.3-astra",
@@ -6771,6 +6771,97 @@
           "outputTokens": 710,
           "cacheCreationTokens": 0,
           "cacheReadTokens": 424034,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 98.59030819999997,
+          "totalTokens": 0,
+          "inputTokens": 1226,
+          "outputTokens": 565299,
+          "cacheCreationTokens": 6703246,
+          "cacheReadTokens": 177779711,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 75.42088099999995,
+          "totalTokens": 0,
+          "inputTokens": 482,
+          "outputTokens": 258315,
+          "cacheCreationTokens": 3304474,
+          "cacheReadTokens": 66681675,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-carbon",
+          "cost": 1.2093344000000001,
+          "totalTokens": 0,
+          "inputTokens": 157166,
+          "outputTokens": 14906,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 781452,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.2-sol",
+          "cost": 0.21153,
+          "totalTokens": 0,
+          "inputTokens": 46097,
+          "outputTokens": 1610,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1032360,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-5.6-luna",
+          "cost": 0.00129476,
+          "totalTokens": 0,
+          "inputTokens": 4979,
+          "outputTokens": 151,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 5888,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon-h",
+          "cost": 0,
+          "totalTokens": 0,
+          "inputTokens": 136373,
+          "outputTokens": 8538,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 427406,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-29",
+      "totalTokens": 146877119,
+      "inputTokens": 960,
+      "outputTokens": 422534,
+      "cacheCreationTokens": 4069056,
+      "cacheReadTokens": 142384569,
+      "totalCost": 65.14654180000004,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 64.99486680000004,
+          "totalTokens": 0,
+          "inputTokens": 958,
+          "outputTokens": 421002,
+          "cacheCreationTokens": 4068975,
+          "cacheReadTokens": 141939154,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 0.151675,
+          "totalTokens": 0,
+          "inputTokens": 2,
+          "outputTokens": 1532,
+          "cacheCreationTokens": 81,
+          "cacheReadTokens": 445415,
           "totalCost": 0
         }
       ]
