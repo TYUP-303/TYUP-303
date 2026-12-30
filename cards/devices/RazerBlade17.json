@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "RazerBlade17",
-  "updatedAt": "2026-12-29T12:00:28.036Z",
+  "updatedAt": "2026-12-30T12:00:24.504Z",
   "totals": {
-    "totalTokens": 9221259784,
-    "inputTokens": 29683785,
-    "outputTokens": 31619475,
-    "cacheCreationTokens": 279962693,
-    "cacheReadTokens": 8877675292,
-    "totalCost": 4940.869706649997
+    "totalTokens": 9549092270,
+    "inputTokens": 29686101,
+    "outputTokens": 33608157,
+    "cacheCreationTokens": 295890870,
+    "cacheReadTokens": 9187588603,
+    "totalCost": 5166.400354849997
   },
   "daily": [
     {
@@ -2508,12 +2508,61 @@
           "totalCost": 0
         }
       ]
+    },
+    {
+      "period": "2026-12-30",
+      "totalTokens": 327832486,
+      "inputTokens": 2316,
+      "outputTokens": 1988682,
+      "cacheCreationTokens": 15928177,
+      "cacheReadTokens": 309913311,
+      "totalCost": 225.53064820000003,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 130.88911720000007,
+          "totalTokens": 0,
+          "inputTokens": 1294,
+          "outputTokens": 1352559,
+          "cacheCreationTokens": 13915756,
+          "cacheReadTokens": 124964816,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 94.64153099999994,
+          "totalTokens": 0,
+          "inputTokens": 1022,
+          "outputTokens": 636123,
+          "cacheCreationTokens": 2012421,
+          "cacheReadTokens": 184948495,
+          "totalCost": 0
+        }
+      ]
     }
   ],
   "toolDaily": {
-    "Codex": {},
-    "Gemini": {},
-    "Copilot": {}
+    "Gemini": {
+      "2026-07-03": 2.2378907000000003,
+      "2026-07-04": 19.633309850000003,
+      "2026-07-05": 4.6321669000000005,
+      "2026-07-06": 1.5414660000000002,
+      "2026-07-19": 4.628137649999998,
+      "2026-08-03": 0.00054725,
+      "2026-09-01": 0.0002065,
+      "2026-10-19": 0.18028860000000002,
+      "2026-10-20": 12.865675349999997,
+      "2026-10-21": 11.873586149999992,
+      "2026-10-22": 0.09177165,
+      "2026-11-18": 0.17481645,
+      "2026-11-27": 1.860519,
+      "2026-11-30": 25.31421495,
+      "2026-12-01": 2.02154295,
+      "2026-12-02": 0.172863,
+      "2026-12-04": 10.18986915,
+      "2026-12-23": 0.896787
+    },
+    "Codex": {}
   },
   "toolLegacy": {}
 }
