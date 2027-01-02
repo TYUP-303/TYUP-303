@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "MacBookAir15",
-  "updatedAt": "2027-01-01T01:00:15.407Z",
+  "updatedAt": "2027-01-02T01:00:14.596Z",
   "totals": {
-    "totalTokens": 48775178074,
-    "inputTokens": 157663397,
-    "outputTokens": 175541823,
-    "cacheCreationTokens": 1328172169,
-    "cacheReadTokens": 47103620579,
-    "totalCost": 31833.663317005005
+    "totalTokens": 48877838269,
+    "inputTokens": 159655124,
+    "outputTokens": 176105195,
+    "cacheCreationTokens": 1333835024,
+    "cacheReadTokens": 47197995686,
+    "totalCost": 31911.614263705003
   },
   "daily": [
     {
@@ -944,7 +944,7 @@
         },
         {
           "modelName": "gemini-3.6-flash-high",
-          "cost": 0.11751015,
+          "cost": 0.2350203,
           "totalTokens": 0,
           "inputTokens": 106465,
           "outputTokens": 1914,
@@ -3132,7 +3132,7 @@
       "outputTokens": 480443,
       "cacheCreationTokens": 3890870,
       "cacheReadTokens": 112852214,
-      "totalCost": 69.52761482499997,
+      "totalCost": 70.00167204999998,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -3156,7 +3156,7 @@
         },
         {
           "modelName": "gemini-3.6-flash-high",
-          "cost": 0.474057225,
+          "cost": 0.94811445,
           "totalTokens": 0,
           "inputTokens": 487711,
           "outputTokens": 10748,
@@ -3596,7 +3596,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 1.0180692749999998,
+          "cost": 1.7469826499999999,
           "totalTokens": 0,
           "inputTokens": 460774,
           "outputTokens": 40107,
@@ -4063,7 +4063,7 @@
       "outputTokens": 1006505,
       "cacheCreationTokens": 5640378,
       "cacheReadTokens": 282243340,
-      "totalCost": 129.8958736749998,
+      "totalCost": 130.24260557499977,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4107,7 +4107,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.3978024,
+          "cost": 0.7956048,
           "totalTokens": 0,
           "inputTokens": 164716,
           "outputTokens": 12208,
@@ -4117,7 +4117,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.31998509999999997,
+          "cost": 0.6399701999999999,
           "totalTokens": 0,
           "inputTokens": 120956,
           "outputTokens": 19990,
@@ -4739,7 +4739,7 @@
       "outputTokens": 2076268,
       "cacheCreationTokens": 13569218,
       "cacheReadTokens": 521636805,
-      "totalCost": 271.42652809999976,
+      "totalCost": 271.75239709999977,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4763,7 +4763,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 1.1153970000000002,
+          "cost": 2.2307940000000004,
           "totalTokens": 0,
           "inputTokens": 390453,
           "outputTokens": 37511,
@@ -4851,7 +4851,7 @@
       "outputTokens": 1902410,
       "cacheCreationTokens": 7519593,
       "cacheReadTokens": 425041155,
-      "totalCost": 246.82684174999983,
+      "totalCost": 249.72323539999982,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4875,7 +4875,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-low",
-          "cost": 3.965178749999995,
+          "cost": 6.861572399999995,
           "totalTokens": 0,
           "inputTokens": 4180214,
           "outputTokens": 114044,
@@ -4913,7 +4913,7 @@
       "outputTokens": 427662,
       "cacheCreationTokens": 8074248,
       "cacheReadTokens": 140147865,
-      "totalCost": 151.99518614999988,
+      "totalCost": 152.01695324999986,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4947,7 +4947,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-low",
-          "cost": 1.3283572499999998,
+          "cost": 1.3501243500000002,
           "totalTokens": 0,
           "inputTokens": 1325237,
           "outputTokens": 67575,
@@ -4985,7 +4985,7 @@
       "outputTokens": 1423506,
       "cacheCreationTokens": 6354296,
       "cacheReadTokens": 189103472,
-      "totalCost": 113.78792039999996,
+      "totalCost": 115.34144414999996,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -5009,7 +5009,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-low",
-          "cost": 2.7071465999999997,
+          "cost": 4.26067035,
           "totalTokens": 0,
           "inputTokens": 2303787,
           "outputTokens": 250424,
@@ -5138,7 +5138,7 @@
       "outputTokens": 3621024,
       "cacheCreationTokens": 11849458,
       "cacheReadTokens": 784930323,
-      "totalCost": 332.82628022499955,
+      "totalCost": 334.03418679999953,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -5162,7 +5162,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-low",
-          "cost": 2.0117828250000005,
+          "cost": 3.2196894000000005,
           "totalTokens": 0,
           "inputTokens": 1919061,
           "outputTokens": 144699,
@@ -5189,7 +5189,7 @@
       "outputTokens": 952191,
       "cacheCreationTokens": 6002945,
       "cacheReadTokens": 266737628,
-      "totalCost": 128.08036072500002,
+      "totalCost": 128.239583325,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -5213,7 +5213,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-low",
-          "cost": 1.01545185,
+          "cost": 1.1746744499999997,
           "totalTokens": 0,
           "inputTokens": 840874,
           "outputTokens": 95175,
@@ -6940,21 +6940,41 @@
     },
     {
       "period": "2027-01-01",
-      "totalTokens": 17540636,
-      "inputTokens": 206,
-      "outputTokens": 125962,
-      "cacheCreationTokens": 1843541,
-      "cacheReadTokens": 15570927,
-      "totalCost": 17.068477400000006,
+      "totalTokens": 120200831,
+      "inputTokens": 1991933,
+      "outputTokens": 689334,
+      "cacheCreationTokens": 7506396,
+      "cacheReadTokens": 109946034,
+      "totalCost": 88.0339523,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-6",
-          "cost": 17.068477400000006,
+          "cost": 80.5586044,
           "totalTokens": 0,
-          "inputTokens": 206,
-          "outputTokens": 125962,
-          "cacheCreationTokens": 1843541,
-          "cacheReadTokens": 15570927,
+          "inputTokens": 1142,
+          "outputTokens": 514041,
+          "cacheCreationTokens": 7354949,
+          "cacheReadTokens": 108390182,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-hydrogen",
+          "cost": 4.8639951,
+          "totalTokens": 0,
+          "inputTokens": 1990781,
+          "outputTokens": 173496,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 974648,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 2.6113527999999997,
+          "totalTokens": 0,
+          "inputTokens": 10,
+          "outputTokens": 1797,
+          "cacheCreationTokens": 151447,
+          "cacheReadTokens": 581204,
           "totalCost": 0
         }
       ]
@@ -6970,19 +6990,19 @@
       "2026-08-06": 5.299614699999999,
       "2026-08-07": 1.1213106499999999,
       "2026-08-10": 0.6304048999999999,
-      "2026-08-13": 0.32396675,
+      "2026-08-13": 0.4414769,
       "2026-09-01": 0.9202835,
       "2026-09-09": 0.000052000000000000004,
       "2026-09-17": 3.1344419999999995,
       "2026-09-23": 0.6588810999999998,
       "2026-09-28": 0.27240685,
-      "2026-10-09": 0.474130225,
+      "2026-10-09": 0.94818745,
       "2026-10-14": 1.23933525,
       "2026-10-15": 0.171278475,
       "2026-10-16": 1.0082046000000002,
       "2026-10-17": 0.199457175,
       "2026-10-18": 0.9504717000000001,
-      "2026-10-19": 3.2835387,
+      "2026-10-19": 4.012452075,
       "2026-10-20": 6.756183974999999,
       "2026-10-21": 1.4215271500000002,
       "2026-10-22": 0.330233325,
@@ -6991,7 +7011,7 @@
       "2026-10-27": 0.9897704250000002,
       "2026-10-28": 1.1425902750000003,
       "2026-10-29": 0.45545737500000005,
-      "2026-10-30": 1.0891168500000001,
+      "2026-10-30": 1.8069043500000002,
       "2026-11-01": 0.7590620249999998,
       "2026-11-02": 0.35965297500000004,
       "2026-11-03": 0.48426359999999985,
@@ -7002,15 +7022,15 @@
       "2026-11-08": 0.411957825,
       "2026-11-09": 0.28899592500000004,
       "2026-11-10": 0.712290975,
-      "2026-11-16": 1.9049250000000002,
+      "2026-11-16": 3.020322,
       "2026-11-17": 0.7526935500000002,
-      "2026-11-18": 3.965178749999995,
-      "2026-11-20": 1.3283572499999998,
-      "2026-11-22": 2.7071465999999997,
+      "2026-11-18": 6.861572399999995,
+      "2026-11-20": 1.3501243500000002,
+      "2026-11-22": 4.26067035,
       "2026-11-23": 32.877016875000024,
       "2026-11-24": 24.439315350000005,
-      "2026-11-25": 8.388882825,
-      "2026-11-26": 3.3036725250000005,
+      "2026-11-25": 9.596789399999999,
+      "2026-11-26": 3.462895125,
       "2026-11-27": 33.99484042500001,
       "2026-11-28": 28.516264500000062,
       "2026-11-30": 0.41017650000000005,
@@ -7035,7 +7055,8 @@
       "2026-12-24": 16.852787175,
       "2026-12-26": 1.8459082500000008,
       "2026-12-28": 1.2093344000000001,
-      "2026-12-30": 3.3456932249999998
+      "2026-12-30": 3.3456932249999998,
+      "2027-01-01": 4.8639951
     },
     "Codex": {
       "2025-09-23": 0.06419050000000001,
